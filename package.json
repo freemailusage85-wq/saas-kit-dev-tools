@@ -1,0 +1,20 @@
+{
+  "name": "saas-kit-dev-tools",
+  "displayName": "SaaS Kit Dev Tools",
+  "description": "Collection of developer tools: commit helper, file type validator, code scanner integration",
+  "version": "1.0.0",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Extension Packs", "Other"],
+  "extensionPack": [
+    "saas-kit-dev.vscode-commit-helper"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/freemailusage85-wq/saas-kit-dev-tools"
+  },
+  "publisher": "saas-kit-dev",
+  "icon": "icon.png",
+  "scripts": {
+    "package": "vsce package"
+  }
+}
